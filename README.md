@@ -1,0 +1,1 @@
+# Readme-md-comunica-o-apigateway-
